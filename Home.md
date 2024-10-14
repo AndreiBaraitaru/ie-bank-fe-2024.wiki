@@ -1,5 +1,6 @@
 Welcome to the IE-Bank-2024 Wiki
-**# 1. Introduction**
+
+**# # 1. Introduction**
 This project was initiated as part of the development for IE Bank Corp, focusing on the enhancement and deployment of a bank account management system. The core objectives included:
 
 Adding a new feature to allow users to input their country when creating bank accounts.
