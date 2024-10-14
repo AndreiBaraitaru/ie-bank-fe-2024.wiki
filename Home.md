@@ -1,6 +1,6 @@
 Welcome to the IE-Bank-2024 Wiki
 
-** 1. Introduction **
+**** 1. Introduction ****
 The project was initiated as part of the development for "IE Bank Corp". The main task was focusing on the enhancement and deployment of a bank account management system. The core objectives included:
 
 * Adding a new feature to allow users to input their country when creating bank accounts.
@@ -9,7 +9,7 @@ The project was initiated as part of the development for "IE Bank Corp". The mai
 * Establishing GitHub Actions (push, pull etc.) to automate the build, test, and deployment processes.
 * The project comprises three key components: frontend, backend, and infrastructure. Each was developed and deployed following the GitHub Flow branching model, with proper unit testing and functional testing implemented to ensure system reliability. Below is a detailed breakdown of the technical aspects of the project and the deployment process.
 
-****# 2. Assumptions and Constraints ****
+**** 2. Assumptions and Constraints ****
 Assumptions:
 * The project will be tested and evaluated within both Development (DEV) and UAT environments.
 * Deployment automation is critical and will be facilitated through GitHub Actions.
@@ -18,7 +18,7 @@ Constraints:
 * The project operates within the limitations of Azure Free Tier, which restricts the available resources and region options.
 * Deployments had to be configured to minimize costs while ensuring adequate performance for the UAT environment.
 
-****# 3. System Overview ****
+**** 3. System Overview ****
 The project is divided into three distinct components, each with its own set of technologies and implementation methods:
 
 1. Frontend: Developed with Vue.js, the frontend provides an interface for users to interact with the bank account system. It allows for account creation, data input (including the newly added country field), and communication with the backend through API calls. The frontend is structured as a Single Page Application (SPA), built using Vue CLI for optimal modularity and scalability.
@@ -27,7 +27,7 @@ The project is divided into three distinct components, each with its own set of 
 
 3. Infrastructure: The entire infrastructure was deployed and managed using Azure Bicep templates, which offer a declarative way to manage cloud resources. The infrastructure includes App Service Plans, Azure App Services for hosting the frontend and backend, and an Azure PostgreSQL Flexible Server for data storage.
 
-****# 4. GitHub Flow Strategy ****
+**** 4. GitHub Flow Strategy ****
 The GitHub Flow strategy played an integral role in maintaining the codebase and ensuring a smooth development-to-deployment pipeline. The strategy involved using branches for feature development, which were then merged into the main branch after being tested and reviewed.
 
 Key Aspects:
@@ -35,7 +35,7 @@ Branching: Feature branches were used to isolate different development efforts. 
 Pull Requests: Before merging changes into the main branch, a pull request was created and reviewed to ensure no breaking changes were introduced. This was especially useful in catching issues early during code reviews and automated tests.
 Merging: Once the pull requests were approved, the code was merged into main. This triggered the deployment workflows via GitHub Actions, ensuring an automated and consistent deployment process across environments.
 
-****# 5. Infrastructure Design and Deployment Process****
+**** 5. Infrastructure Design and Deployment Process****
 Infrastructure as Code (IaC) was a core part of the project, and Azure Bicep was chosen for defining and automating the cloud infrastructure. This approach made it easy to version-control infrastructure and ensure that environments (DEV and UAT) were consistently deployed and managed (Made a lot of commits and deployments).
 
 Key Resources Provisioned:
