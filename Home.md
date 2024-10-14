@@ -108,6 +108,9 @@ The ERD visualizes the relationship between users, bank accounts, and transactio
 Data Flow Diagram (DFD):
 The DFD outlines the flow of data between the frontend, backend, and database, highlighting key interactions for account creation and data retrieval.
 
+![image](https://github.com/user-attachments/assets/554e0fa0-519e-4b80-9fca-9d4d2568f7bb)
+
+
 # 12. Release Strategy
 The project followed a two-environment release strategy:
 
