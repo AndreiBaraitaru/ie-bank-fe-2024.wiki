@@ -48,6 +48,10 @@ Define Bicep Templates: A Bicep template was in the files to define all the nece
 GitHub Actions for Deployment: A GitHub Actions workflow was set up to deploy the Bicep templates to Azure. The workflow is triggered on each push to the main branch and automatically provisions or updates the resources in the respective environments (DEV or UAT).
 Automated Rollbacks: If any deployment failed, GitHub Actions would automatically revert the changes, ensuring no partial deployments or broken states in the UAT environment.
 
+System Infrastructure Diagram:
+![image](https://github.com/user-attachments/assets/89917aaf-fc57-4e21-b16a-cbb19be8ccfb)
+
+
 # 6. Frontend Implementation
 The frontend was developed using Vue.js, chosen for its simplicity and ease of integration with backend APIs. The frontend is a Single Page Application (SPA), meaning it loads once and dynamically interacts with the backend without refreshing the page.
 
@@ -104,11 +108,12 @@ Infrastructure: [GitHub Repository](https://github.com/AndreiBaraitaru/ie-bank-i
 # 11. System Modeling
 Entity-Relationship Diagram (ERD):
 The ERD visualizes the relationship between users, bank accounts, and transactions. The country field is a new attribute tied directly to each bank account.
+![image](https://github.com/user-attachments/assets/554e0fa0-519e-4b80-9fca-9d4d2568f7bb)
 
 Data Flow Diagram (DFD):
 The DFD outlines the flow of data between the frontend, backend, and database, highlighting key interactions for account creation and data retrieval.
 
-![image](https://github.com/user-attachments/assets/554e0fa0-519e-4b80-9fca-9d4d2568f7bb)
+![image](https://github.com/user-attachments/assets/4c6c14f6-efad-449e-a489-b26c00828d27)
 
 
 # 12. Release Strategy
