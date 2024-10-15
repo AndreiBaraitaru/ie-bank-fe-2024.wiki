@@ -168,6 +168,4 @@ Azure Backend URL (UAT): [abaraitaru-be-uat.azurewebsites.net](https://abaraitar
 Deployment pictures: https://imgur.com/a/ehirWeW
 
 # 17. Conclusion
-The project provided extensive experience in DevOps, including cloud deployment, infrastructure automation, and code integration. It was a good dive into more modern tools such as GitHub Actions and Azure Bicep, which streamlined the workflow and overall got me understand that it's highly important as a programmer to be able to manage code efficiently and deploy scalable systems in the cloud.
-
-Thank you for exploring this project, and f
+The project provided extensive experience in DevOps, including cloud deployment, infrastructure automation, and code integration. It was a good dive into more modern tools such as GitHub Actions and Azure Bicep, which streamlined the workflow and overall got me understand that it's highly important as a programmer to be able to manage code efficiently and deploy scalable systems (in the cloud as well).
